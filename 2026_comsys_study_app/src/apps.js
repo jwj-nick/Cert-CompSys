@@ -2,6 +2,24 @@
 // Each entry maps to a JSX file in jsxfiles/
 export const apps = [
   {
+    id: 'app1-number-systems',
+    title: 'Number Systems',
+    description: '2의 보수, 보수 뺄셈, 오버플로우, 가감산기 학습',
+    category: 'Computer Architecture',
+  },
+  {
+    id: 'app2-conversion-tree',
+    title: 'Conversion & Tree',
+    description: '진법 변환 (2/8/10/16진수), 이진 트리 순회',
+    category: 'Computer Architecture',
+  },
+  {
+    id: 'app3-code-systems',
+    title: 'Code Systems',
+    description: 'BCD, 3초과 코드, 그레이 코드 등 부호화 시스템',
+    category: 'Computer Architecture',
+  },
+  {
     id: 'mod-n-counter-design',
     title: 'MOD-N Counter Design',
     description: '비동기 MOD-N 카운터 설계 도구 (파형 시각화, J/K/CP 로직)',

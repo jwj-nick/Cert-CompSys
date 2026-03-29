@@ -1,6 +1,6 @@
 # CompSys Study Apps
 
-정보처리기사 / 컴퓨터시스템 학습용 인터랙티브 앱 모음 (8개)
+정보처리기사 / 컴퓨터시스템 학습용 인터랙티브 앱 모음 (11개)
 
 ## Quick Start
 
@@ -16,6 +16,9 @@ npm run dev        # 개발 서버 실행 → http://localhost:5173
 
 | App | Category | 내용 |
 |-----|----------|------|
+| Number Systems | Computer Architecture | 2의 보수, 보수 뺄셈, 오버플로우, 가감산기 |
+| Conversion & Tree | Computer Architecture | 진법 변환 (2/8/10/16진수), 이진 트리 순회 |
+| Code Systems | Computer Architecture | BCD, 3초과 코드, 그레이 코드 등 부호화 시스템 |
 | MOD-N Counter Design | Digital Logic | 비동기 MOD-N 카운터 설계, 파형 시각화 |
 | Counter Circuit Exam | Digital Logic | BCD/MOD-12/MOD-6 카운터 회로 시험 |
 | Counter Types Quiz | Digital Logic | 플립플롭, Johnson, MOD-N 단답형 퀴즈 |
@@ -37,6 +40,9 @@ study_apps/
 │   ├── Dashboard.jsx       # 포탈/대시보드 (앱 선택 UI)
 │   └── apps.js             # 앱 레지스트리 (메타데이터)
 └── jsxfiles/               # 개별 학습 앱 (각각 독립 React 컴포넌트)
+    ├── app1-number-systems.jsx
+    ├── app2-conversion-tree.jsx
+    ├── app3-code-systems.jsx
     ├── c-tracing-practice.jsx
     ├── comprehensive-practice.jsx
     ├── counter-circuit-exam.jsx
