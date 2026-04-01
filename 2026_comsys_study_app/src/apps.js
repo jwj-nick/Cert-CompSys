@@ -67,4 +67,52 @@ export const apps = [
     description: '종합 연습 (OS, 컴퓨터구조, 디지털 논리)',
     category: 'Comprehensive',
   },
+  {
+    id: 'part4-1-register-transfer',
+    title: '4-1. 레지스터 전송과 마이크로 동작',
+    description: '레지스터, 플래그, 시프트 연산 단답형 (10문항)',
+    category: 'PART4 컴퓨터시스템',
+  },
+  {
+    id: 'part4-2-software',
+    title: '4-2. 소프트웨어 이해와 구현',
+    description: '컴파일러, 로더, 인터프리터 등 단답형 (7문항)',
+    category: 'PART4 컴퓨터시스템',
+  },
+  {
+    id: 'part4-3-cpu',
+    title: '4-3. CPU',
+    description: '명령어 형식, 주소지정, 명령 사이클 단답형 (16문항)',
+    category: 'PART4 컴퓨터시스템',
+  },
+  {
+    id: 'part4-4-microprogram',
+    title: '4-4. 마이크로 프로그램 제어구조',
+    description: 'Fetch/Execute 마이크로 오퍼레이션 단답형 (5문항)',
+    category: 'PART4 컴퓨터시스템',
+  },
+  {
+    id: 'part4-5-alu-design',
+    title: '4-5. 연산 프로세서 설계',
+    description: '논리 연산, RISC/CISC, 펌웨어 단답형 (7문항)',
+    category: 'PART4 컴퓨터시스템',
+  },
+  {
+    id: 'part4-6-memory',
+    title: '4-6. 메모리구조',
+    description: '캐시, RAM 구성, 가상메모리, 인터리빙 단답형 (20문항)',
+    category: 'PART4 컴퓨터시스템',
+  },
+  {
+    id: 'part4-7-io',
+    title: '4-7. 입출력 구조',
+    description: 'DMA, 인터럽트, 채널, 데이지체인 단답형 (13문항)',
+    category: 'PART4 컴퓨터시스템',
+  },
+  {
+    id: 'part4-8-parallel',
+    title: '4-8. 병렬 컴퓨터 구조',
+    description: '파이프라인, Flynn 분류, 해저드 단답형 (7문항)',
+    category: 'PART4 컴퓨터시스템',
+  },
 ];
