@@ -110,6 +110,12 @@ export const apps = [
     category: 'PART4 컴퓨터시스템',
   },
   {
+    id: 'software-engineering',
+    title: '소프트웨어 공학',
+    description: '테스트, 재공학, SPICE, CMMI 단답형 (22문항: 원문제 8 + 변형 14)',
+    category: 'Software Engineering',
+  },
+  {
     id: 'part4-8-parallel',
     title: '4-8. 병렬 컴퓨터 구조',
     description: '파이프라인, Flynn 분류, 해저드 단답형 (7문항)',
