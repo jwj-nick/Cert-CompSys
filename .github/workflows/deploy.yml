@@ -1,4 +1,4 @@
-name: Deploy Study App to GitHub Pages
+name: Deploy Study Apps to GitHub Pages
 
 on:
   push:
@@ -26,11 +26,21 @@ jobs:
         with:
           node-version: 20
 
-      - name: Install and Build
+      - name: Build 2026_comsys_study_app
         working-directory: 2026_comsys_study_app
         run: |
           npm ci
           npm run build
+
+      - name: Build 2026_after_exam_app
+        working-directory: 2026_after_exam_app
+        run: |
+          npm ci
+          npm run build
+
+      - name: Combine dist folders
+        run: |
+          cp -r 2026_after_exam_app/dist 2026_comsys_study_app/dist/2026_after_exam_app
 
       - uses: actions/configure-pages@v5
 
